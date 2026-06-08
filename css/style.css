@@ -1,0 +1,32 @@
+:root{
+    /*declação de variaveis*/
+    --cor-letra-h1: #34db37;
+    --cor-letra-h2: #80eb06;
+    --fonte-padrao: 'Arial', sans-serif;
+    --cor-fundo:#000000;
+    --cor-fundo-div: #fa0000;
+
+
+
+    --img-width: 300px;
+    --img-height: auto;
+
+}
+body{
+    font-family: var(--fonte-padrao);
+    background-color: var(--cor-fundo);
+}
+img{
+    width: var(--img-width);
+    height: var(--img-height);
+}
+h1{
+    color: var(--cor-letra-h1);
+}
+div{
+    /*100% viewport width*/
+    width: 100vw;
+    /*100% viewport height*/
+    height: 100vh;
+    background-color:  var(--cor-fundo-div);
+}
