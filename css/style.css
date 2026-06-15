@@ -30,3 +30,7 @@ div{
     height: 100vh;
     background-color:  var(--cor-fundo-div);
 }
+*{
+    margin: 0px;
+    padding: 10px;
+}
